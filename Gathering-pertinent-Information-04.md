@@ -1,8 +1,10 @@
 Electromagnetic lock
 The most basic type of electronic lock is a magnetic lock (informally called a "mag lock"). A large electro-magnet is mounted on the door frame and a corresponding armature is mounted on the door. When the magnet is powered and the door is closed, the armature is held fast to the magnet. Mag locks are simple to install and are very attack-resistant. One drawback is that improperly installed or maintained mag locks can fall on people,[dubious – discuss] and also that one must unlock the mag lock to both enter and to leave.
+![image](https://user-images.githubusercontent.com/120326982/208243237-6ad38cfa-8f28-4875-ada9-e296b068dad4.png)
 
 
 There are several types of locking mechanisms are there,
+![image](https://user-images.githubusercontent.com/120326982/208243317-bfd194b3-4c14-4df8-81b2-1afe9c22f585.png)
 
 Different Lock Mechanisms to Choose From
 Padlocks. A padlock is not permanent and comes in different ranges of sizes. 
