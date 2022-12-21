@@ -24,30 +24,3 @@ https://en.wikipedia.org/wiki/Electromagnetic_lock
  *door status 
 
 
-2]the electric part of the drawer use magnets,solenoids,or motors actuate the lock by either supplying or removing power
-
-![ELECTRONIC LOCK](https://user-images.githubusercontent.com/119565864/207372813-2c08b213-9049-4ffc-b798-f9abb189dee6.jpg)
-
-3]the mechanical part of the drawer uses the physical movement and the force of anather object , a key
-
-4]a standerd mortise lock with a solenoid activated within that places a barrier to the lock from the outside
-
-5]The mechanical component that prevents mated shafts and other machine elements from moving out positionwhen subjected to external forces
-
-6]once the items are kept inside the drawer the lock automatically lock behind then
-
-LINK OF PERTINANT INFO:https://en.wikipedia.org/wiki/Electronic_lock
-An electromagnetic lock magnetic lock or maglock is a locking device that consists of an electromagnet and an armature plate. It is a magnet that is created when an electrical current is passed through a solenoid coiled wire wrapped around a metal core
-
-![image](https://user-images.githubusercontent.com/120326982/208168828-7d2bf14d-2129-457b-8f05-f82c3a40d604.png)
-
-There are two main types of electric locking devices. Locking devices can be either fail safe or fail secure A fail-secure locking device remains locked when power is lost. Fail-safe locking devices are unlocked when de-energized. Direct pull electromagnetic locks are inherently fail-safe.
-
-![image](https://user-images.githubusercontent.com/120326982/208169123-241c72bc-7e47-4dfb-954f-4a61a7b0d482.png)
-
-An electromagnetic lock creates a magnetic field when energized or powered up, causing an electromagnet and armature plate to become attracted to each other strongly enough to keep a door from opening
-
-![image](https://user-images.githubusercontent.com/120326982/208169457-600e5765-35cb-46fc-8c8b-7da3de1492a7.png)
-
-
-
