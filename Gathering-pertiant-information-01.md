@@ -12,7 +12,7 @@ An electromagnetic lock creates a magnetic field when energized or powered up, c
 
 *Remote operation: it can be turned on and off remotely by adjusting the power source
 
-*Easy to install: Magnetic locks are generally easier to install than other locks since there are no interconnecting parts
+*Easy to install: Magnetic locks are generally easier to install than other locks since there are no interconnecting parts.
 
 *Quick to operate: Magnetic locks unlock instantly when the power is cut, allowing for quick release in comparison to other locks
 
