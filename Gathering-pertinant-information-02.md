@@ -15,6 +15,6 @@
 
 5]The mechanical component that prevents mated shafts and other machine elements from moving out positionwhen subjected to external forces
 
-6]once the items are kept inside the drawer the lock automatically lock behind then
+6]once the items are kept inside the drawer the lock automatically lock behind then.
 
 LINK OF PERTINANT INFO:https://en.wikipedia.org/wiki/Electronic_lock
