@@ -19,4 +19,5 @@ total |   | 14 | 2 |   | 26 | 6
 </body>
 </html>
 
-C) SELECTED DESIGN 
+![image](https://user-images.githubusercontent.com/119557461/209107944-a4337976-d011-445e-a3c0-534c661cdd6c.png)
+
