@@ -16,5 +16,10 @@ Fast product delivery | Safe and secure system
   | Good software
 
 <!--EndFragment-->
+
+
+B) FUNCTION TREE 
+![3a8a2d25-b8a2-4360-b82d-de8e50d865af](https://user-images.githubusercontent.com/119557461/209106225-2b8abc05-35f3-43d6-b63a-4df85c384cbe.jpg)
+
 </body>
 </html>
