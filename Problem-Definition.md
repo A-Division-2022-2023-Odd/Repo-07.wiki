@@ -22,3 +22,9 @@
 <!--EndFragment-->
 </body>
 </html>
+Problem definition 0.1
+An Electromechanical lock based on the automatic opening and closing which includes security alarm for unauthorised access,which is purely based on finger print sensor with the budget of 5000 and which can be the accessed through mobile.The delievery of the product is to be by the end of this month.This lock is safe and durable with low maintenance and has a rechargable battery.
+
+Problem definition 0.2
+An electromechanical lock based on a combination lock and a finger print sensor,which opens and closes automatically and includes a security alarm for unauthorized access along with an easy and convienient access through mobile  ,and also gives an indication when closed. It should come within the budget of 5000 and should be delivered by the end of this month .It should also be aesthetically pleasing ,recharagable,low maintenance and durable .
+
