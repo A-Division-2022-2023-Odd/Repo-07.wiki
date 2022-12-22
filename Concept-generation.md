@@ -23,3 +23,21 @@ B) FUNCTION TREE
 
 </body>
 </html>
+
+
+C) MORPHOLOGICAL CHART
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
+-- | -- | -- | -- | -- | -- | --
+1 | Automatic opening and closing | lock mechanism |   | Coupling mechanism | Single gear mechanism |  
+2 | Security alarm | - | - | - | beep sound | -
+3 | Durable | wood | Steel | Copper | wood | Aluminium
+4 | Rechargable | - | - | secondary cells | alkaline batteries | -
+5 | Lock | pincode | card & pincode | biometric | combination lock | biometric and passcode
+
+<!--EndFragment-->
+</body>
+</html> 
