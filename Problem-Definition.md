@@ -29,5 +29,4 @@ An Electromechanical lock based on the automatic opening and closing which inclu
 Problem definition 0.2:
 
 
-An electromechanical lock based on a combination lock and a finger print sensor,which opens and closes automatically and includes a security alarm for unauthorized access along with an easy and convienient access through mobile  ,and also gives an indication when closed. It should come within the budget of 5000 and should be delivered by the end of this month .It should also be aesthetically pleasing ,recharagable,low maintenance and durable.
-
+An electromechanical lock which is aesthetically pleasing ,low maintenance and durable and based on combination lock and finger print sensor,which also includes security alarm for unauthorized access along with an easy and convienient access through mobile ,and also gives an indication when closed. It should come within the budget of 5000.
